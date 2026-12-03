@@ -1,0 +1,32 @@
+
+# Unity - Carpetas temporales
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Builds locales
+[Bb]uild/
+[Bb]uilds/
+
+# Configuraciones de editores
+.vs/
+.idea/
+
+# Archivos generados por Unity
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svclog
+*.tmp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

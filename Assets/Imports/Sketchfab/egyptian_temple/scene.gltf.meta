@@ -1,0 +1,62 @@
+fileFormatVersion: 2
+guid: 4031c8816d5de684981d45831a423cbf
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\scene.bin
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\scene.bin
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_1_specularf0.png
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_1_specularf0.png
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_9_baseColor.jpeg
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_9_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_10_baseColor.jpeg
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_10_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_11_baseColor.jpeg
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_11_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_12_baseColor.jpeg
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_12_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_13_baseColor.jpeg
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_13_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_14_baseColor.jpeg
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_14_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_15_baseColor.jpeg
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_15_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_16_baseColor.jpeg
+    assetPath: Assets\Imports\Sketchfab\egyptian_temple\textures\auto_16_baseColor.jpeg
+  reportItems:
+  - type: 2
+    code: 20
+    messages:
+    - KHR_materials_specular
